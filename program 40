@@ -1,0 +1,10 @@
+#include<stdio.h>
+void main()
+{
+    float basic,da,hra,total;
+    scanf("%f",&basic);
+    da=basic*10/100;
+    hra=basic*20/100;
+    total=basic+da+hra;
+    printf("%f",total);
+}
