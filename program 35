@@ -1,0 +1,10 @@
+#include<stdio.h>
+void main()
+{
+    int n;
+    scanf("%d",&n);
+    if(n%5==0)
+        printf("Divisible");
+    else
+        printf("Not Divisible");
+}
